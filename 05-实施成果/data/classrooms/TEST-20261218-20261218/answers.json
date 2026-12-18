@@ -1,0 +1,13 @@
+{
+  "room_id": "TEST-20261218",
+  "archived_at": "2026-12-18T11:26:46.155Z",
+  "mask_version": "sha256-8",
+  "records": [
+    {
+      "qid": 1,
+      "student_mask": "INVALID",
+      "option": 0,
+      "duplicate": false
+    }
+  ]
+}

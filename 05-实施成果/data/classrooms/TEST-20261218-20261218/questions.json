@@ -1,0 +1,16 @@
+{
+  "room_id": "TEST-20261218",
+  "archived_at": "2026-12-18T11:26:46.155Z",
+  "mask_version": "sha256-8",
+  "records": [
+    {
+      "qid": 1,
+      "stem": "第一阶段",
+      "options": [
+        "规划",
+        "设计"
+      ],
+      "correct_option": "0"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "room_id": "TEST-20261218",
+  "archived_at": "2026-12-23T07:03:41.070Z",
+  "mask_version": "sha256-8",
+  "records": [
+    {
+      "student_mask": "6eb2a9c3-8001",
+      "major": "信息资源管理",
+      "status": "正常"
+    }
+  ]
+}

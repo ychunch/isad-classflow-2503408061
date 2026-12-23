@@ -1,0 +1,13 @@
+{
+  "room_id": "TEST-20261218",
+  "archived_at": "2026-12-23T07:03:41.070Z",
+  "mask_version": "sha256-8",
+  "records": [
+    {
+      "id": 1,
+      "student_mask": "6eb2a9c3-8001",
+      "content": "听懂了",
+      "ts": "2026-12-23T07:03:41.070Z"
+    }
+  ]
+}
